@@ -2436,5 +2436,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-11-16",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "drawl",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "present",
+          "miss",
+          "present",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "intra",
+        [
+          "miss",
+          "miss",
+          "miss",
+          "present",
+          "present"
+        ]
+      ],
+      [
+        "mylar",
+        [
+          "miss",
+          "miss",
+          "present",
+          "present",
+          "present"
+        ]
+      ],
+      [
+        "drawl",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
