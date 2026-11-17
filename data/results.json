@@ -2484,5 +2484,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-11-17",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "roast",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "present",
+          "miss",
+          "present",
+          "present",
+          "present"
+        ]
+      ],
+      [
+        "psora",
+        [
+          "miss",
+          "present",
+          "present",
+          "present",
+          "present"
+        ]
+      ],
+      [
+        "rosal",
+        [
+          "hit",
+          "hit",
+          "present",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "roast",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
