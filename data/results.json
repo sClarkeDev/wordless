@@ -2532,5 +2532,43 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-11-19",
+    "won": true,
+    "attempts": 3,
+    "solved_word": "clout",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "miss",
+          "miss",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "noily",
+        [
+          "miss",
+          "present",
+          "miss",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "clout",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
