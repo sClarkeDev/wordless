@@ -2570,5 +2570,43 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-11-26",
+    "won": true,
+    "attempts": 3,
+    "solved_word": "tense",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "hit",
+          "miss",
+          "miss",
+          "present"
+        ]
+      ],
+      [
+        "neist",
+        [
+          "present",
+          "hit",
+          "miss",
+          "hit",
+          "present"
+        ]
+      ],
+      [
+        "tense",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
