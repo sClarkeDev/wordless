@@ -2608,5 +2608,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "sauce",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "present",
+          "present",
+          "miss",
+          "miss",
+          "present"
+        ]
+      ],
+      [
+        "salet",
+        [
+          "hit",
+          "hit",
+          "miss",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "saice",
+        [
+          "hit",
+          "hit",
+          "miss",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "sauce",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
