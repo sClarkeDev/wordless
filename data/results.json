@@ -2656,5 +2656,73 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "won": false,
+    "attempts": 6,
+    "solved_word": null,
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "miss",
+          "miss",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "unity",
+        [
+          "miss",
+          "miss",
+          "present",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "gitch",
+        [
+          "present",
+          "hit",
+          "present",
+          "miss",
+          "present"
+        ]
+      ],
+      [
+        "bight",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "dight",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "kight",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
