@@ -2724,5 +2724,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "rally",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "present",
+          "miss",
+          "present",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "intra",
+        [
+          "miss",
+          "miss",
+          "miss",
+          "present",
+          "present"
+        ]
+      ],
+      [
+        "mylar",
+        [
+          "miss",
+          "present",
+          "hit",
+          "present",
+          "present"
+        ]
+      ],
+      [
+        "rally",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
