@@ -2772,5 +2772,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "diode",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "present",
+          "miss",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "loden",
+        [
+          "miss",
+          "present",
+          "present",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "oxide",
+        [
+          "present",
+          "miss",
+          "present",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "diode",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
