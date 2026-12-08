@@ -2820,5 +2820,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "smoky",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "miss",
+          "miss",
+          "present",
+          "present"
+        ]
+      ],
+      [
+        "tousy",
+        [
+          "miss",
+          "present",
+          "miss",
+          "present",
+          "hit"
+        ]
+      ],
+      [
+        "skody",
+        [
+          "hit",
+          "present",
+          "hit",
+          "miss",
+          "hit"
+        ]
+      ],
+      [
+        "smoky",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
