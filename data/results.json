@@ -2868,5 +2868,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "quiet",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "present",
+          "miss",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "eldin",
+        [
+          "present",
+          "miss",
+          "miss",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "civet",
+        [
+          "miss",
+          "present",
+          "miss",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "quiet",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
