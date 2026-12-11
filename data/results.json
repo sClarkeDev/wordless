@@ -2916,5 +2916,73 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "won": true,
+    "attempts": 6,
+    "solved_word": "zilch",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "miss",
+          "miss",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "unity",
+        [
+          "miss",
+          "miss",
+          "present",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "milch",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "filch",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "pilch",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "zilch",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
