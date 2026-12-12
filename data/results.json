@@ -2984,5 +2984,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "agave",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "hit",
+          "present",
+          "miss",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "aline",
+        [
+          "hit",
+          "miss",
+          "miss",
+          "miss",
+          "hit"
+        ]
+      ],
+      [
+        "agaze",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "miss",
+          "hit"
+        ]
+      ],
+      [
+        "agave",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
