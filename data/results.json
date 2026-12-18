@@ -3070,5 +3070,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "tread",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "present",
+          "present",
+          "present",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "crate",
+        [
+          "miss",
+          "hit",
+          "present",
+          "present",
+          "present"
+        ]
+      ],
+      [
+        "trefa",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "miss",
+          "present"
+        ]
+      ],
+      [
+        "tread",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
