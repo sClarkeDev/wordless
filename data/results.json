@@ -3118,5 +3118,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "stuck",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "miss",
+          "miss",
+          "miss",
+          "present"
+        ]
+      ],
+      [
+        "sluit",
+        [
+          "hit",
+          "miss",
+          "hit",
+          "miss",
+          "present"
+        ]
+      ],
+      [
+        "stunk",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "miss",
+          "hit"
+        ]
+      ],
+      [
+        "stuck",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
