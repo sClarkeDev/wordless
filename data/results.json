@@ -3166,5 +3166,53 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "won": true,
+    "attempts": 4,
+    "solved_word": "abode",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "hit",
+          "present",
+          "miss",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "anole",
+        [
+          "hit",
+          "miss",
+          "hit",
+          "miss",
+          "hit"
+        ]
+      ],
+      [
+        "adobe",
+        [
+          "hit",
+          "present",
+          "hit",
+          "present",
+          "hit"
+        ]
+      ],
+      [
+        "abode",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
