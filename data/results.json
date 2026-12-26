@@ -3214,5 +3214,43 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "won": true,
+    "attempts": 3,
+    "solved_word": "react",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "present",
+          "hit",
+          "present",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "dearn",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "react",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
