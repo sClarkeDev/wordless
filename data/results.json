@@ -3252,5 +3252,63 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "won": true,
+    "attempts": 5,
+    "solved_word": "guilt",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "miss",
+          "miss",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "unity",
+        [
+          "present",
+          "miss",
+          "hit",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "built",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "quilt",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ],
+      [
+        "guilt",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
