@@ -3310,5 +3310,63 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "won": true,
+    "attempts": 5,
+    "solved_word": "sleet",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "present",
+          "miss",
+          "miss",
+          "present"
+        ]
+      ],
+      [
+        "istle",
+        [
+          "miss",
+          "present",
+          "present",
+          "present",
+          "present"
+        ]
+      ],
+      [
+        "blest",
+        [
+          "miss",
+          "hit",
+          "hit",
+          "present",
+          "hit"
+        ]
+      ],
+      [
+        "slept",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "miss",
+          "hit"
+        ]
+      ],
+      [
+        "sleet",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
