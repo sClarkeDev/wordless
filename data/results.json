@@ -3368,5 +3368,63 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "won": true,
+    "attempts": 5,
+    "solved_word": "shiny",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "miss",
+          "miss",
+          "miss",
+          "present"
+        ]
+      ],
+      [
+        "sluit",
+        [
+          "hit",
+          "miss",
+          "miss",
+          "present",
+          "miss"
+        ]
+      ],
+      [
+        "sinky",
+        [
+          "hit",
+          "present",
+          "present",
+          "miss",
+          "hit"
+        ]
+      ],
+      [
+        "snipy",
+        [
+          "hit",
+          "present",
+          "hit",
+          "miss",
+          "hit"
+        ]
+      ],
+      [
+        "shiny",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
