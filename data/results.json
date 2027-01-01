@@ -3426,5 +3426,43 @@
         ]
       ]
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "won": true,
+    "attempts": 3,
+    "solved_word": "lyric",
+    "guesses": [
+      [
+        "aeros",
+        [
+          "miss",
+          "miss",
+          "hit",
+          "miss",
+          "miss"
+        ]
+      ],
+      [
+        "murti",
+        [
+          "miss",
+          "miss",
+          "hit",
+          "miss",
+          "present"
+        ]
+      ],
+      [
+        "lyric",
+        [
+          "hit",
+          "hit",
+          "hit",
+          "hit",
+          "hit"
+        ]
+      ]
+    ]
   }
 ]
